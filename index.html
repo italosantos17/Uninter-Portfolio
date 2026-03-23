@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ítalo Santos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li><a href="#sobre" class="menu-link">Sobre mim</a></li>
+            <li><a href="#formacao" class="menu-link">Formação</a></li>
+            <li><a href="#Portfolio" class="menu-link">Portfolio</a></li>
+            <li><a href="#contato" class="menu-link">Contato</a></li>
+            <li><button id="toggle-tema">☀️ Modo Claro</button></li>
+        </ul>
+    </nav>
+
+    <header class="cabecalho">
+        <div class="foto-codificada">
+            <img src="imagens/FotoPerfil.png" alt="foto Ítalo Santos" class="foto-perfil">
+        </div>
+        <h1>Ítalo Santos</h1>
+        <p class="sub-titulo">Desenvolvedor Full Stack</p>
+    </header>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                "Olá! Sou um Desenvolvedor Full Stack em transição, dedicado e em constante evolução. Tenho estudado tecnologias modernas para criar interfaces responsivas, acessíveis e visualmente impactantes. Estou pronto para aplicar meus conhecimentos em projetos reais, trazendo dedicação, aprendizado rápido e foco em soluções eficientes. Vamos construir algo incrível juntos?"
+            </p>
+            <h3 class="hobbie">Meus Hobbies favoritos</h3>
+            <ul class="lista">
+                <li>Musculação</li>
+                <li>Tocar Violão</li>
+                <li>Assistir Séries</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="formacao" class="sobre">
+        <h3 class="sub-formação">Formação Acadêmica</h3>
+        <div class="sobre-formacao">
+            <p class="paragrafo-formacao">
+                <strong>Curso:</strong> ADS | <strong>Instituição:</strong> UNINTER 
+                <br>
+                 <strong>Previsão:</strong> 2027<br>
+                <strong>Inglês:</strong> Intermediário <br> 
+                <strong>Outros:</strong> Informática – Tecnocomp
+            </p>
+        </div>
+        </section>
+       
+   <section id="Portfolio" class="Portfolio">
+    <h2 class="projetos-titulos">Portfólio - Meus projetos</h2>
+    
+    <div class="projetos-caixa">
+        
+        <div class="projetos-android">
+            <a href="https://italosantos17.github.io/projeto-android/" target="_blank">
+                <img src="imagens/projetoandroid.png" alt="Projeto Android" class="projeto-imagem">
+            </a>
+            <div class="caixa-texto-projeto">
+                <h3>Mascote Android</h3>
+                <p>Conceitos fundamentais de HTML e CSS.</p>
+            </div>
+        </div> <div class="projetos-android">
+            <a href="https://italosantos17.github.io/projeto-cordel/#" target="_blank">
+                <img src="imagens/projetocordel.png" alt="projeto2" class="projeto-imagem">
+            </a>
+            <div class="caixa-texto-projeto">
+                <h3>Poesia do Milton Duarte</h3>
+                <p class="paragrafo-projetos">Meu segundo projeto com html e css</p>
+            </div>
+        </div> </div> </section>
+
+    <section id="contato" class="contato">
+        <h2 class="contato-titulo">Entre Em Contato</h2>
+        <div class="contato-codificado">
+            <form class="formulario-contato" id="formulario">
+                <div class="grupo-form">
+                    <input id="nome" type="text" placeholder="Digite seu nome:" class="campo-form" required />
+                </div>
+                <div class="grupo-form">
+                    <input id="email" type="email" placeholder="Digite seu E-mail:" class="campo-form" required />
+                </div>
+                <div class="grupo-form">
+                    <textarea id="mensagem" class="campo-form" placeholder="Digite sua Mensagem:" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="botao1-form" id="botao-enviar">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <p>Todos os direitos reservados - <strong>Ítalo Santos</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
